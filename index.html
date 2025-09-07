@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Horror Game - Babylon.js</title>
+  <style>
+    html, body { margin: 0; padding: 0; overflow: hidden; background: black; }
+    canvas { width: 100%; height: 100%; display: block; }
+
+    #ui {
+      position: absolute;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 300px;
+    }
+
+    #stamina-bar, #fear-bar {
+      width: 100%;
+      height: 20px;
+      margin: 5px 0;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid #aaa;
+    }
+
+    #stamina-fill {
+      height: 100%;
+      width: 100%;
+      background: limegreen;
+    }
+
+    #fear-fill {
+      height: 100%;
+      width: 0%;
+      background: crimson;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="renderCanvas"></canvas>
+
+  <!-- UI -->
+  <div id="ui">
+    <div id="stamina-bar"><div id="stamina-fill"></div></div>
+    <div id="fear-bar"><div id="fear-fill"></div></div>
+  </div>
+
+  <!-- Babylon.js -->
+  <script src="https://cdn.babylonjs.com/babylon.js"></script>
+  <script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script>
+
+  <!-- Game Code -->
+  <script src="game.js"></script>
+</body>
+</html>
